@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "438474672944",
+    "project_id": "gestion-riesgos-a45df",
+    "storage_bucket": "gestion-riesgos-a45df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438474672944:android:0904deb9d8003f0d1e56f5",
+        "android_client_info": {
+          "package_name": "com.example.gestion_riesgos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEupuz4UVqnK6qmnVo7cK9AiD8T7nYFlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438474672944:android:e7a145c97394e8111e56f5",
+        "android_client_info": {
+          "package_name": "com.example.reports"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEupuz4UVqnK6qmnVo7cK9AiD8T7nYFlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
